@@ -1,0 +1,142 @@
+{
+ "v": 1,
+ "at": "2026-12-04T13:09:05.173Z",
+ "scope": "app",
+ "summary": {
+  "fails": 3,
+  "reflex": 0,
+  "warns": 7
+ },
+ "files": {
+  "src/AnswerCard.tsx": {
+   "handlers": [
+    "onBlur={() => setActive(null)}",
+    "onClick={() => setOpen(!open)}",
+    "onFocus={() => setActive(n)}",
+    "onMouseEnter={() => setActive(n)}",
+    "onMouseLeave={() => setActive(null)}"
+   ],
+   "links": [
+    "{`#src-${answerId}-${n}`}"
+   ],
+   "fields": [],
+   "hooks": [],
+   "ids": [],
+   "scripts": []
+  },
+  "src/App.tsx": {
+   "handlers": [
+    "onChange={(e) => setQuestion(e.target.value)}",
+    "onChanged={refresh}",
+    "onClick={stop}",
+    "onSubmit={submit}"
+   ],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "ask-why",
+    "question"
+   ],
+   "scripts": []
+  },
+  "src/Documents.tsx": {
+   "handlers": [
+    "onChange={(e) => void upload(e.target.files)}",
+    "onClick={() => void remove(d)}",
+    "onClick={onChanged}"
+   ],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "docs-h",
+    "files"
+   ],
+   "scripts": []
+  },
+  "src/ThemeToggle.tsx": {
+   "handlers": [
+    "onClick={toggle}"
+   ],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [],
+   "scripts": []
+  },
+  "src/main.tsx": {
+   "handlers": [],
+   "links": [],
+   "fields": [],
+   "hooks": [],
+   "ids": [],
+   "scripts": []
+  }
+ },
+ "wiring": {
+  "handlers": [
+   "onBlur={() => setActive(null)}",
+   "onChange={(e) => setQuestion(e.target.value)}",
+   "onChange={(e) => void upload(e.target.files)}",
+   "onChanged={refresh}",
+   "onClick={() => setOpen(!open)}",
+   "onClick={() => void remove(d)}",
+   "onClick={onChanged}",
+   "onClick={stop}",
+   "onClick={toggle}",
+   "onFocus={() => setActive(n)}",
+   "onMouseEnter={() => setActive(n)}",
+   "onMouseLeave={() => setActive(null)}",
+   "onSubmit={submit}"
+  ],
+  "links": [
+   "{`#src-${answerId}-${n}`}"
+  ],
+  "fields": [],
+  "hooks": [],
+  "ids": [
+   "ask-why",
+   "docs-h",
+   "files",
+   "question"
+  ]
+ },
+ "scripts": {},
+ "pages": {
+  "http://localhost:5303/": {
+   "links": [],
+   "fields": [
+    "#files",
+    "#question"
+   ],
+   "actions": [],
+   "forms": [
+    {
+     "key": "form 1",
+     "attrs": [
+      "method=get"
+     ],
+     "fields": [
+      "#question"
+     ],
+     "hidden": [],
+     "submits": 1,
+     "controls": [
+      "input[type=text]",
+      "button[type=submit]"
+     ]
+    }
+   ],
+   "hooked": [],
+   "headings": [
+    "ask my docs",
+    "documents"
+   ],
+   "figures": [],
+   "images": [],
+   "controls": 5,
+   "words": 50
+  }
+ }
+}

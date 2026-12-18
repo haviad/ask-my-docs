@@ -1,0 +1,20 @@
+{"question": "How often does the plate reader need to be calibrated?", "expected_file": "halcyon-9-manual.md", "answer_text": "every 30 days"}
+{"question": "What does error E42 mean?", "expected_file": "halcyon-9-manual.md", "answer_text": "lid is open"}
+{"question": "How many hours can a lamp be used before it is spent?", "expected_file": "halcyon-9-manual.md", "answer_text": "2,000 hours"}
+{"question": "Which chemical must never touch the instrument stage?", "expected_file": "halcyon-9-manual.md", "answer_text": "never use bleach"}
+{"question": "Where can I rinse my eyes in an emergency?", "expected_file": "safety-policy.md", "answer_text": "eyewash station is next to door 4"}
+{"question": "What do I do when a large amount of liquid is spilled?", "expected_file": "safety-policy.md", "answer_text": "call security on extension 5555"}
+{"question": "How quickly must an incident be reported?", "expected_file": "safety-policy.md", "answer_text": "within 24 hours"}
+{"question": "Where do we gather when the fire alarm sounds?", "expected_file": "safety-policy.md", "answer_text": "car park B"}
+{"question": "How cold must frozen samples be when they arrive?", "expected_file": "sample-handling.md", "answer_text": "-70 C or colder"}
+{"question": "How long do we hold on to leftover samples after the report?", "expected_file": "sample-handling.md", "answer_text": "90 days"}
+{"question": "On which day do couriers take returned samples?", "expected_file": "sample-handling.md", "answer_text": "Thursdays"}
+{"question": "When is a sample turned away because of temperature?", "expected_file": "sample-handling.md", "answer_text": "more than 2 hours"}
+{"question": "For how many years is raw instrument data stored?", "expected_file": "data-retention.md", "answer_text": "7 years"}
+{"question": "At what time does the nightly backup start?", "expected_file": "data-retention.md", "answer_text": "02:00"}
+{"question": "Who has to sign off before customer data is deleted?", "expected_file": "data-retention.md", "answer_text": "Data Owner and the Quality Manager"}
+{"question": "Which cipher protects data on disk?", "expected_file": "data-retention.md", "answer_text": "AES-256"}
+{"question": "When do I receive my building badge?", "expected_file": "onboarding.md", "answer_text": "badge from reception at 9:00"}
+{"question": "How much holiday do staff get each year?", "expected_file": "onboarding.md", "answer_text": "25 days of annual leave"}
+{"question": "How long does the trial period last?", "expected_file": "onboarding.md", "answer_text": "6 months"}
+{"question": "How do I get permission to park in car park A?", "expected_file": "onboarding.md", "answer_text": "parking permit"}
